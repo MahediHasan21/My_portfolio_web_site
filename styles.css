@@ -52,12 +52,12 @@ body{
     color: #00bbff;
 }
 .logo:hover{
-    color: rgb(186, 10, 255) scale(1.1);
-    text-shadow: 0px 0px 26px rgba(183, 0, 255, 0.963)  ;
+    color: rgb(255, 255, 255) scale(1.1);
+    text-shadow: 0px 0px 26px rgba(0, 229, 255, 0.963)  ;
 }
 .logo span{
-    color: #aa57f9;
-   text-shadow: 0px 0px 26px rgba(183, 0, 255, 0.963)  ;
+    color: #03eaff;
+   text-shadow: 0px 0px 26px rgba(43, 209, 255, 0.963)  ;
 }
 .navbar a{
 
@@ -72,9 +72,10 @@ body{
 
 }
 .navbar a:hover,navbar a.active{
-    border-bottom: 4px #00c8ff;
-    color: #aa57f9;
-     text-shadow: 0px 0px 26px rgb(247, 0, 255)  ;
+    border-bottom: 4px  rgb(102, 245, 255);
+    color: #ffffff;
+     text-shadow: 0px 0px 26px rgb(0, 217, 255)
+                    ;
 }  
 
 #menu-icon{
@@ -555,6 +556,12 @@ span{
     margin-bottom: 5rem;
     color: #00c8ff;
 }
+    .contract span{
+        color: white;
+        
+        
+    
+    }
 .contract form{
     max-width: 70rem;
     margin: 1rem auto;
@@ -642,52 +649,90 @@ span{
 }
 .footer p{
     margin-top: 1rem;
-    font-size: 1.4rem;
+    font-size: 1rem;
     color: #ffffff;
 }
 @media (max-width: 768px){
-    .header{
-        padding: 2rem 4%;
-    }
+   
     #menu-icon{
         display: block;
     }
     .navbar{
         position: absolute;
         top: 100%;
-        right: -100%;
-        width: 100%;
+        right: 0;
+        width: 50%;
+        padding: 1rem 3%;
+        border-left: 2px solid #1db4ff;
+        border-bottom-left-radius: blur(20px) ;
         background: rgba(19, 19, 19, 0.9);
-        backdrop-filter: blur(10px);
+        backdrop-filter: blur(20px);
         text-align: center;
+        border-bottom: 2px solid var(--bg-color);
         transition: var(--transition-speed) ease;
+        display: none;
     }
     .navbar.active{
-        right: 0;
+      display: block;
     }
     .navbar a{
         display: block;
         margin: 2rem 0;
         font-size: 2.5rem;
+        color: #ffffff;
     }
+
     .home{
         flex-direction: column;
-        gap: 5rem;
+        margin:5rem 4rem;
+
     }
-    .home-img img,
-    .about-img img{
-        width: 50vw;
-        height: 50vw;
+    .home-content h3{
+        font-size: 2.6rem;
+
     }
-    .services-container{
-        grid-template-columns: 1fr;
+    .home-content h1{
+        font-size: 8rem;
+        margin-top: 3rem;
+
     }
-    .wrapper{
-        grid-template-columns: 1fr;
+    .home-content p{
+        max-width: 600px;
+        margin: 0 auto;
+
     }
-    .testimonials-item{
-        min-width: 100%;
-    }
+    .home-img img {
+    width: 60vw;          /* or 80%, depending on how big you want */
+    height: 60vw;         /* same as width to keep circle */
+    max-width: 400px;     /* optional limit */
+    max-height: 400px;    /* match max-width */
+    border-radius: 50%;   /* keeps it circular */
+    object-fit: cover;    /* crops nicely */
+    margin: 2rem auto;    /* centers it */
+    display: block;
 }
 
-/* End of Path: styles.css */
+    .about{
+        flex-direction: column-reverse;
+    }
+  .about-img img {
+    width: 60vw;          /* responsive size */
+    height: 60vw;         /* same as width to keep circle */
+    max-width: 350px;     /* optional limit */
+    max-height: 350px;    /* match max-width */
+    border-radius: 50%;   /* keeps it circular */
+    object-fit: cover;    /* crops nicely */
+    margin: 2rem auto;    /* centers */
+    display: block;
+}
+
+    .services h2{
+        margin-bottom: 3rem;
+    }
+    .services-container{
+        grid-template-columns: repeat(1,1fr);
+    }
+   
+}
+
+/* End of Path: styles.css */ 
