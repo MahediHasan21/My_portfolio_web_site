@@ -587,6 +587,54 @@ span{
     margin: 1rem 0;
     resize: none;
 }
+
+/* Table styling only */
+.table {
+  margin-top: 20px;
+  overflow-x: auto;
+  border-radius: 2px; /* allows scrolling if table is wide */
+}
+
+#outputtable {
+  width: 100%;
+  border-collapse: collapse; /* removes double borders */
+  font-family: Arial, sans-serif;
+  
+}
+
+#outputtable th,
+#outputtable td {
+  border: 1px solid #00fffb; /* light gray border */
+  padding: 10px;
+  text-align: left;
+  
+}
+
+#outputtable th {
+  background-color: #000000; /* light gray header background */
+  font-weight: bold;
+}
+
+#outputtable tr:nth-child(even) {
+  background-color: #000000; /* zebra striping */
+}
+
+
+#outputtable button {
+  padding: 5px 10px;
+  margin: 2px;
+  border: none;
+  background-color: #00d5ff;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+#outputtable button:hover {
+  background-color: #00aaff;
+  box-shadow: #00aaff;
+}
+
 .contract form .btn{
     margin-top: 2rem;
 }
